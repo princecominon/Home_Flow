@@ -1,0 +1,6 @@
+{
+  "name": "HomeFlow",
+  "description": "Modern family finance management app with expense tracking, shared budgets, savings goals, and smart bill reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

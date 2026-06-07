@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="0"
+                android:startY="0"
+                android:endX="108"
+                android:endY="108">
+                <!-- Transitioning from deep space Navy background to primary brand highlights -->
+                <item android:offset="0.0" android:color="#0A0F1D" />
+                <item android:offset="0.5" android:color="#121B30" />
+                <item android:offset="1.0" android:color="#004D40" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Geometric framing to add vector depth style -->
+    <path
+        android:fillColor="#0B3731"
+        android:pathData="M 0,108 L 45,108 L 0,63 Z" />
+</vector>
